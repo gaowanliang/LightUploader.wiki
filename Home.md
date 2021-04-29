@@ -8,6 +8,7 @@
 
 
 #### Google Drive
-Enter command `LightUploader -v 3` to get, after that, the obtained `authorization code` is authorized in the form of `LightUploader -v 3 -a "authorization code"`
 
-输入 `LightUploader -v 3` 获取授权链接，之后将获取到的`授权码`以 `LightUploader -v 3 -a "authorization code"` 方式授权
+Enter command `LightUploader -v 3` to get
+
+输入 `LightUploader -v 3` 获取授权链接
